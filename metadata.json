@@ -1,0 +1,5 @@
+{
+  "name": "InspiraQuotes",
+  "description": "A motivational quote application featuring daily inspiration, a vast library of quotes, and a favorites collection. Designed with a mobile-first experience.",
+  "requestFramePermissions": []
+}
